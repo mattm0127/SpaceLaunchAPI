@@ -1,0 +1,5 @@
+INFO 2025-11-15 09:33:56,990 autoreload 27040 28660 Watching for file changes with StatReloader
+INFO 2025-11-15 09:35:45,056 autoreload 27040 28660 C:\Users\mattm\Documents\Coursera-REST\RestScrape\scraper\__init__.py changed, reloading.
+INFO 2025-11-15 09:35:45,835 autoreload 21648 18828 Watching for file changes with StatReloader
+INFO 2025-11-15 09:36:11,069 autoreload 21648 18828 C:\Users\mattm\Documents\Coursera-REST\RestScrape\scraper\__init__.py changed, reloading.
+INFO 2025-11-15 09:36:11,810 autoreload 22796 11688 Watching for file changes with StatReloader

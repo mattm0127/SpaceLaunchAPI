@@ -1,9 +1,8 @@
 from celery import shared_task
 import requests
 from bs4 import BeautifulSoup
-import json
 
-#@shared_task(bind=True)
+@shared_task(bind=True)
 def scrape_data_and_post(self, api_url=None):
     spacex_url = "https://content.spacex.com/api/spacex-website/launches-page-tiles/upcoming"
     r = requests.get(spacex_url)

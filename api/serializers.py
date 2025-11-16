@@ -52,7 +52,7 @@ class LaunchInformationSerializer(serializers.ModelSerializer):
             date=date, time=time, launch_site=launch_site_instance
             ).first()
         if existing_instance:
-            logger.info('Launch Information, exists. Returning current entry')
+            logger.info('Launch Information exists. Returning current entry')
             return existing_instance
         else:
             return LaunchInformation.objects.create(

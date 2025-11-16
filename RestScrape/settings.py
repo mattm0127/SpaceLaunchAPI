@@ -29,7 +29,7 @@ SECRET_KEY = config('SECRET_KEY', 'Default-Secret-Key')
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = config('DEBUG', True, cast=bool)
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['macorapp.net', 'www.macorapp.net']
 
 
 # Application definition
@@ -140,7 +140,7 @@ CELERY_BEAT_SCHEDULE = {
     'run-scraper-every-six-hours': {
         'task': 'scraper.tasks.scrape_data_and_save',
         'schedule': 60 * 60 * 6,  # 6 hours in seconds
-        'args': (), # Arguments for the task function
+        'args': ('http://localhost:8000/api/launch-information/'), # Arguments for the task function
     },
 }
 

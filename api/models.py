@@ -34,4 +34,4 @@ class LaunchInformation(models.Model):
     url = models.URLField()
 
     def __str__(self):
-        return f"P{self.date}: {self.rocket.name} - {self.mission}"
+        return f"{self.date}: {self.rocket.name} - {self.mission}"

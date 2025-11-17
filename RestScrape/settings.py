@@ -29,7 +29,7 @@ SECRET_KEY = config('SECRET_KEY', 'Default-Secret-Key')
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = config('DEBUG', True, cast=bool)
 
-ALLOWED_HOSTS = ['macorapp.net', 'www.macorapp.net']
+ALLOWED_HOSTS = []
 
 
 # Application definition
